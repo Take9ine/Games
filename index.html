@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--simple snake game UI-->
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <title>Simple Snake Game</title>
+        <link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- icons for controls and theme toggle -->
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+         <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+         <script src="main.js" defer></script>
+    </head>
+    <body>
+        <div class="wrapper">
+            <!--score display -->
+            <div class="game-details">
+                <span class="score">Score: 0</span>
+                <span class="high-score">High Score: 0</span>
+            </div>
+            <!-- level, actions, and theme toggle -->
+            <div class="top-bar">
+                <div class="level-selector">
+                    <span>Level:</span>
+                    <button data-speed="250">Easy</button>
+                    <button data-speed="150">Medium</button>
+                    <button data-speed="80">Hard</button>
+                </div>
+                <div class="game-actions">
+                    <button id="themeBtn" title="Toggle theme" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+                    <button id="resetBtn">Reset</button>
+                    <button id="pauseBtn">Pause</button>
+                </div>
+            </div>
+            <!-- Game grid -->
+            <div class="play-board" aria-label="Snake game board"></div>
+            <!-- Touch controls for mobile-->
+            <div class="controls" aria-label="Direction controls">
+                    <i data-key="ArrowUp" class="fa-solid fa-arrow-up-long"></i>
+                    <i data-key="ArrowDown" class="fa-solid fa-arrow-down-long"></i>
+                    <i data-key="ArrowLeft" class="fa-solid fa-arrow-left-long"></i>
+                    <i data-key="ArrowRight" class="fa-solid fa-arrow-right-long"></i>
+            </div>
+            <!-- Food legend -->
+            <div class="key-panel">
+                    <div class="key-item">
+                        <div class="key-box food-green"></div>
+                        <span>Green - Food</span>
+                    </div>
+                    <div class="key-item">
+                        <div class="key-box food-poison"></div>
+                        <span>Purple - Poison</span>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
