@@ -2,3 +2,7 @@
 .gitignore
 Dockerfile
 .dockerignore
+.env
+.env.*
+!.env.example
+docker-compose.yml
